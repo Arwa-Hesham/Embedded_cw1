@@ -1,0 +1,10 @@
+Part,Description,Quantity,Manufacturer,Part Number,Datasheet,Price (EGP),Total Price (EGP)
+Microcontroller,"ATmega328P-PU, 8-bit MCU",1,Microchip,ATMEGA328P-PU,https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega328P-Data-Sheet-DS40002061B.pdf,95.00,95.00
+Crystal Oscillator,"16 MHz Crystal Resonator",1,Generic,XTAL-16MHZ,https://microohm-eg.com/product/16mhz-crystal-oscillator-hc49s/,5.00,100.00
+Capacitors,"22 pF Ceramic Capacitor (for crystal)",2,Generic,CERA-22PF,https://microohm-eg.com/product/ceramic-capacitor-22pf-50v-5/,1.00,101.00
+Voltage Regulator,"5 V Voltage Regulator (LM7805)",1,STMicroelectronics,L7805CV,https://www.st.com/resource/en/datasheet/l7805.pdf,10.00,111.00
+LED,"Blue LED, 3 mm",1,Generic,3MM-BLUE,https://mostelectronic.com/shop/displays-lcd-7-seg-led/leds-displays-lcd-7-seg-led/led-blue-color-3mm/,1.00,112.00
+Resistors,"330 Ω, 0.25 W",2,Generic,330R,https://microohm-eg.com/product/resistors-330-ohm-1-4-watt-10pcs/,1.50,113.50
+Push Button,"Tactile Push Button Switch",1,Generic,TACT-6x6,https://microohm-eg.com/product/press-4pin-push-button-switch-6x6x7-5mm/,1.00,114.50
+Breadboard,"MB-102 400-point Solderless Breadboard",1,Generic,MB-102,https://microohm-eg.com/product/mb102-830-points-solderless-prototype-pcb-breadboard-high-quality/,35.00,149.50
+Jumper Wires,"Male-to-Male Jumper Wires",5,Generic,JW-MM-65,https://microohm-eg.com/product/jumper-wires-for-bread-board-arduino-65pcs/,5.00,154.50

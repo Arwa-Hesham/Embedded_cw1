@@ -1,0 +1,7 @@
+Part,Description,Quantity,Manufacturer,Part Number,Datasheet,Price (EGP),Total Price (EGP)
+Arduino UNO,"Arduino UNO",1,Microchip,"Arduino Uno",https://www.alldatasheet.com/datasheet-pdf/pdf/1943445/ARDUINO/ARDUINO-UNO.html,450.00,450.00
+Push Button,"Mini Push Button 4 Pin 6x6x12mm",1,Makers Electronics,"B3F-1000",https://datasheets.maximintegrated.com/en/ds/MAX232.pdf,2.00,452.00
+LED,"Yellow LED, 5mm",1,Every Light Electronics,204-10UBC/S400-A6,,0.50,452.50
+Resistor,"330 Ohm, 0.25W",2,Yageo,MFR-25FBF52-330R,,0.50,453.50
+Jumper Wires,"Male-to-Male",5,Generic,JW-MM-65,,1.00,458.50
+Breadboard,"MB-102 400-point solderless breadboard",1,Generic,MB-102,,40.00,498.50
